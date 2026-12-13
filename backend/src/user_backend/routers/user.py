@@ -26,7 +26,7 @@ async def get_user(user_id: int):
             id=user.id,
             name=user.name,
             age=user.age,
-            male=not user.male
+            male=user.male
         )
 
 
